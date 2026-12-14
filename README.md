@@ -1,3 +1,5 @@
+**English** | [日本語](README.ja.md)
+
 ## Hi there 👋 I'm mazgi (Hidenori Matsuki)
 
 ![mazgi's GitHub stats](https://github-readme-stats.vercel.app/api?username=mazgi&count_private=true&show_icons=true)
