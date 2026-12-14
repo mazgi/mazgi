@@ -3,11 +3,11 @@
 ![mazgi's GitHub stats](https://github-readme-stats.vercel.app/api?username=mazgi&count_private=true&show_icons=true)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mazgi&layout=compact&langs_count=10&hide=html)](https://github.com/anuraghazra/github-readme-stats)
 
-### 🧭 Who I Am
+## 🧭 Who I Am
 - **Product Manager & Builder**: Crafting AI, platform, and infrastructure services with a focus on simplicity and developer experience.
 - Building tools, workflows, and spaces that turn complex technical systems into accessible, human experiences.
 
-### 💭 Philosophy
+## 💭 Philosophy
 - **Focus on the Core ("Koto")**: Stay focused on delivering essential value rather than getting distracted by noise or ego.
 - **Accountability & Transparency**: Speak up constructively, own what I say, and keep communication open and transparent.
 - **Build Small, Iterate Fast**: Ship early, test with real interactions, and continuously refine.
@@ -15,7 +15,7 @@
 - **Technology as a Creative Medium**: Engineering, automation, and storytelling are all forms of creation that enrich each other.
 - **Sustainable Pace & Craftsmanship**: Building durable, well-scoped systems over over-engineered hype.
 
-### 🎯 Current Focus
+## 🎯 Current Focus
 - **AI & Platform Engineering**: Practical LLM applications, API abstractions, and containerized serverless workflows.
 
 ## Links
